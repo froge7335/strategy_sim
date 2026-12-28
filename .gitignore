@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/.env.example
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/backtester/
+!/strategies/
+
+# Sample strategies
+/strategies/*
+!/strategies/mean_reversion.py
+!/strategies/poly_threshold.py
+!/strategies/sma_cross.py
+
+.env
+__pycache__/
