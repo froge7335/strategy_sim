@@ -1,6 +1,8 @@
 """Write BTC 15-minute market history to Excel. Times are UTC.
 
 uv run --with openpyxl python -m backtester.export --start 2026-10-15 --end 2026-10-16
+
+Legacy Class
 """
 
 from __future__ import annotations
